@@ -1,0 +1,39 @@
+target/
+.env
+node_modules
+dist/
+**/node-compile-cache
+data/
+presharedkey
+privatekey
+**/.svelte-kit
+.svelte-kit
+apps/client/.svelte-kit
+**/.pnpm-store
+
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+**/build
+
+config/seeds/ldap/users*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+config/deployer/kubectl/*
+config/deployer/k8s/secrets/*
