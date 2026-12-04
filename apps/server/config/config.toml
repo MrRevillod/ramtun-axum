@@ -8,6 +8,12 @@ body-limit = "5MB"
 request-timeout = { enabled = true, timeout = "15s" }
 router-prefix = "/api"
 
+[web.logger]
+enabled = true
+level = "auto"
+log-query = false
+skip-paths = []
+
 [socketio]
 ack-timeout = "5s"
 connect-timeout = "45s"
@@ -49,7 +55,6 @@ refresh_cookie_name = "RAMTUN_REFRESH_TOKEN"
 
 [tracing]
 enabled = true
-display = false
 filter = "debug,sword=info,sqlx=error"
 format = "dev"
 time-style = "none"
